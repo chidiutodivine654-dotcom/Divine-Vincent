@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Vibez | Web Developrofile.jpgper</title>
+    <image src="profile.jpg" alt=""></image>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #080b10;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            padding: 25px;
+        }
+        :root {
+            --gold: #f5b942;
+            --card: #111820;
+            --text: #b8c1cc;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+        /* Profile*/
+        .profile{
+            background:linear-gradient(135deg, #111820,#080b10);
+            border: 1px solid #252d36;
+            border-radius: 20px;
+            padding: 50px 20px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .profile img{
+            width: 130px;
+            height:130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--gold);
+            padding: 4px;
+            margin-bottom: 20px;
+        }
+        .profile h1 {
+            color:#c5cbd3;
+            letter-spacing:3px;
+            font-size: 13px;
+        }
+        /* sections */
+
+        .section {
+            background: var(--card);
+            border: 1px solid #252d36;
+            border-radius: 16px
+            padding: 30px:
+            margin-bottom: 20px
+        }
+        .section h2{
+            color: var(--gold)
+            font-size: 22px
+            margin-bottom: 20px;
+        }
+        .section p {
+            color: var(--text);
+            line-height: 1.8;
+        }
+        /* skills */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .skill {
+            background: #26313d;
+            color: #e0e6ed
+            padding: 10px 18px
+            border-radius: 30px:
+            font-size: 14px:
+            transition: o.3s:
+        }
+
+        .skill:hover {
+            background: var(--gold);
+            color: #080b10;
+            transform: translateY(-4px);
+        }
+        /* project */
+        .project {
+            background: #080b10;
+            border-left: 4px solid var(--gold);
+            padding: 25px;
+            border-radius: 10px;
+        }
+        .project h3{
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .project p {
+            margin-bottom: 20px;
+        }
+        .project a {
+            display: inline-block;
+            color: #080b10;
+            background: var(--gold);
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        /* contact */
+        .contact {
+            text-align: center;
+        }
+        .contact a {
+            color: var(--gold);
+            text-decoration: none;
+            display: inline-black;
+            margin-top: 15px;
+        }
+        footer{
+            text-align: center;
+            color: #687482;
+            padding: 25px;
+            font-size: 13px;
+        }
+        /* mobile */
+        @media (max-width: 600px){
+            body {
+                padding: 40px 15px;
+            }
+            .profile h1 {
+                font-size: 28px;
+            }
+            .section {
+                padding: 22px;
+            }
+            .section h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <img src="profile.jpg" alt="Vibez profile picture">
+            <h1>Vibezz</h1>
+            <p>Web Developer</p>
+        </div>
+        <section class="section">
+            <h2>About Me</h2>
+            <p>I am an aspiring web developer passionate about creating modern,attractive and responsive websites. I am currently learning HTML and CSS while building my skills in website development.
+            </p>
+         </section>
+        <section class="section>"
+            <h2>My Skills</h2>
+            <div class="skills>"
+                class="skill">HTML</span>></span>
+                class="skill">css</span><span>
+                class="skill">responsive design</span><span class="skill">VS Code</span>
+                <span class="skill"live server</span></span>
+            </div>
+        </section>
+        <section class="section">
+            <h2>featured project</h2>
+            <div class="project">
+                <h3>My first portfolio</h3>
+                <p>A personal website designed to introduce myself and showcase my journey as a web developer.</p>
+                <a href="#">View project</a>
+            </div>
+        </section>
+            </div></body>
+
+                
+    
+</body>
+</html>
